@@ -1,0 +1,105 @@
+{
+  "items": [
+    {
+      "seedKey": "lost-wallet",
+      "type": "lost",
+      "reporter": "owner@lumen.test",
+      "title": "Black leather wallet",
+      "description": "A folded black leather wallet with a library card in the main slot and a small tear on the left corner. It also held a student card and a little cash.",
+      "category": "Wallet or purse",
+      "color": "black",
+      "brand": "Fossil",
+      "distinctiveMarks": "Tear on the left corner and a library card inside",
+      "location": "Main library, second floor reading room",
+      "eventDate": "2026-11-28",
+      "privateHint": "The library card uses the name on the student record.",
+      "status": "open"
+    },
+    {
+      "seedKey": "found-wallet",
+      "type": "found",
+      "reporter": "finder@lumen.test",
+      "title": "Black leather wallet",
+      "description": "Found a black leather Fossil wallet on the library steps. There is a tear on the left corner and a library card inside. I left the cash and cards untouched.",
+      "category": "Wallet or purse",
+      "color": "black",
+      "brand": "Fossil",
+      "distinctiveMarks": "Tear on the left corner, library card still inside",
+      "location": "Steps outside the main library",
+      "eventDate": "2026-11-28",
+      "privateHint": "I can meet at the library desk.",
+      "status": "unclaimed"
+    },
+    {
+      "seedKey": "lost-keys",
+      "type": "lost",
+      "reporter": "guest@lumen.test",
+      "title": "Silver house keys on a red ring",
+      "description": "Three silver keys on a red metal ring, with a small round torch charm. Last seen after a class change near the north gate.",
+      "category": "Keys",
+      "color": "silver",
+      "brand": "",
+      "distinctiveMarks": "Red ring and a round torch charm",
+      "location": "North gate, bench by the bus stop",
+      "eventDate": "2026-12-01",
+      "privateHint": "One key has a blue plastic cap.",
+      "status": "open"
+    },
+    {
+      "seedKey": "found-bottle",
+      "type": "found",
+      "reporter": "finder@lumen.test",
+      "title": "Blue water bottle",
+      "description": "A tall blue metal water bottle with a dent near the base and a white sticker that is mostly peeled off. It was left on a cafeteria table.",
+      "category": "Other",
+      "color": "blue",
+      "brand": "",
+      "distinctiveMarks": "Dent near the base and a peeled white sticker",
+      "location": "Cafeteria, table by the window",
+      "eventDate": "2026-12-02",
+      "privateHint": "",
+      "status": "unclaimed"
+    },
+    {
+      "seedKey": "lost-phone",
+      "type": "lost",
+      "reporter": "owner@lumen.test",
+      "title": "Black phone with a cracked corner",
+      "description": "A black phone in a clear case. The bottom-right corner of the glass is cracked, and the lock screen shows a mountain photo. It was lost after an evening class.",
+      "category": "Electronics",
+      "color": "black",
+      "brand": "Samsung",
+      "distinctiveMarks": "Cracked bottom-right corner and a mountain lock screen",
+      "location": "Lecture block B, room 12",
+      "eventDate": "2026-11-30",
+      "privateHint": "The case has a small green sticker on the back.",
+      "status": "under_review"
+    },
+    {
+      "seedKey": "found-phone",
+      "type": "found",
+      "reporter": "finder@lumen.test",
+      "title": "Black Samsung phone",
+      "description": "A black Samsung phone in a clear case, found on a bench outside lecture block C. The screen locks immediately and I could not see a wallpaper. No obvious crack from a quick look.",
+      "category": "Electronics",
+      "color": "black",
+      "brand": "Samsung",
+      "distinctiveMarks": "Clear case, no obvious name on the outside",
+      "location": "Bench outside lecture block C",
+      "eventDate": "2026-12-01",
+      "privateHint": "It is in the department office drawer.",
+      "status": "unclaimed"
+    }
+  ],
+  "reviews": [
+    {
+      "lostSeed": "lost-phone",
+      "foundSeed": "found-phone",
+      "score": 6.4,
+      "confidence": "medium",
+      "reasoning": "Both reports describe a black Samsung phone in a clear case near the lecture blocks. The cracked corner and the lock-screen photo are not confirmed by the found report, so a moderator should decide.",
+      "matchedAttributes": ["black Samsung phone", "clear case", "lecture-block area"],
+      "conflictingAttributes": ["cracked corner not described", "buildings B and C differ"]
+    }
+  ]
+}
