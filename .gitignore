@@ -1,0 +1,13 @@
+node_modules/
+.env
+*.log
+logs/
+dist/
+coverage/
+uploads/*
+!uploads/.gitkeep
+.local-mongo-uri
+*.zip
+.DS_Store
+source/client/dist/
+source/server/logs/
