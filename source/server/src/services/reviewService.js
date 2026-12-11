@@ -54,7 +54,7 @@ async function approveReview(reviewId, admin, note) {
     imageSkippedReason: review.imageSkippedReason,
   });
   review.decision = 'superseded';
-  review.note = 'Replaced by the confirmed lumen record.';
+  review.note = 'Replaced by the confirmed reunion record.';
   review.decidedAt = new Date();
   review.decidedBy = admin._id;
   await review.save();

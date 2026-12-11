@@ -20,7 +20,7 @@ function lumenCopy({ score, lostTitle, foundTitle, byAdmin }) {
 }
 
 async function commitMatch({ lostId, foundId, score, source, actorId, note, imageUsed = false, imageSkippedReason = '', analysis = {} }) {
-  if (!lostId || !foundId) throw new AppError('A lumen needs both a lost report and a found report.', 422);
+  if (!lostId || !foundId) throw new AppError('A reunion needs both a lost report and a found report.', 422);
   if (String(lostId) === String(foundId)) throw new AppError('A report cannot be matched with itself.', 422);
 
   const lostBefore = await Item.findById(lostId);
@@ -117,7 +117,7 @@ async function commitMatch({ lostId, foundId, score, source, actorId, note, imag
       $set: {
         decision: 'superseded',
         decidedAt: new Date(),
-        note: 'A lumen was confirmed for one of these reports.',
+        note: 'A reunion was confirmed for one of these reports.',
       },
     }
   );
@@ -156,7 +156,7 @@ async function safeNotify(input) {
   try {
     await notificationService.notify(input);
   } catch (error) {
-    logger.error('A lumen notice could not be saved.', { message: error.message, kind: input.kind });
+    logger.error('A reunion notice could not be saved.', { message: error.message, kind: input.kind });
   }
 }
 

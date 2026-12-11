@@ -33,7 +33,7 @@ export function Notifications() {
       <header className="page-head row-head">
         <div>
           <h1>Notices</h1>
-          <p>A lumen, a thank-you, and a moderator decision all land here.</p>
+          <p>A reunion, a thank-you, and a moderator decision all land here.</p>
         </div>
         {rows.some((row) => !row.readAt) && <button className="btn btn-ghost" type="button" onClick={readAll}>Mark all read</button>}
       </header>

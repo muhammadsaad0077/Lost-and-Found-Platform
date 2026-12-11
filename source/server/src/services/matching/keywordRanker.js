@@ -16,7 +16,7 @@ function same(left, right) {
 
 /**
  * Orders candidate reports before they are sent to Gemini.
- * The number it returns is a queue rank, never a lumen score.
+ * The number it returns is a queue rank, never a reunion score.
  */
 function rankScore(anchor, candidate) {
   if (!anchor || !candidate) return 0;

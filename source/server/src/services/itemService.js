@@ -235,7 +235,7 @@ async function closeItem(id, user, note) {
 async function markReturned(id, user, note) {
   const item = await Item.findById(id);
   if (!item) throw new AppError('That report does not exist.', 404);
-  if (item.status === 'returned') throw new AppError('This lumen is already marked as returned.', 409);
+  if (item.status === 'returned') throw new AppError('This reunion is already marked as returned.', 409);
   if (item.status !== 'matched' || !item.matchedWith) {
     throw new AppError('Only a confirmed match can be marked as returned.', 409);
   }

@@ -3,7 +3,7 @@ const { AppError } = require('../../utils/AppError');
 /**
  * Turns one comparison score into the only outcome the product is allowed to take.
  *
- * score > 8        automatic lumen
+ * score > 8        automatic reunion
  * 5 <= score <= 8  moderator review
  * score < 5        no state change
  */
@@ -22,7 +22,7 @@ class MatchPolicy {
 
   /**
    * Applies the same bands to a whole set of pairs.
-   * Automatic lumen happens only when a single pair scores above 8.
+   * Automatic reunion happens only when a single pair scores above 8.
    * Two pairs above 8 would name two different objects as the same one,
    * so those pairs wait for a moderator instead.
    *

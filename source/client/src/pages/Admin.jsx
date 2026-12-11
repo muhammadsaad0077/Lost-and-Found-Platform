@@ -88,7 +88,7 @@ export function Admin() {
     <div className="page">
       <header className="page-head">
         <h1>Moderation</h1>
-        <p>Confirm a possible match, or leave the report alone. Automatic lumen has already happened when a single score was above 8.</p>
+        <p>Confirm a possible match, or leave the report alone. Automatic reunion has already happened when a single score was above 8.</p>
       </header>
       {error && <p className="note">{error}</p>}
       {stats && !stats.integrations?.gemini && (

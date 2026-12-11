@@ -152,10 +152,10 @@ class MatchingService {
           analysis: chosen.analysis,
           imageUsed: chosen.analysis.imageUsed,
           imageSkippedReason: chosen.analysis.imageSkippedReason,
-          note: 'Automatic lumen because a single score was above 8.',
+          note: 'Automatic reunion because a single score was above 8.',
         });
       } catch (error) {
-        logger.warn('Automatic lumen was refused. The reports were left for review when the score still qualifies.', {
+        logger.warn('Automatic reunion was refused. The reports were left for review when the score still qualifies.', {
           message: error.message,
         });
         if (chosen.analysis.score > 8) {

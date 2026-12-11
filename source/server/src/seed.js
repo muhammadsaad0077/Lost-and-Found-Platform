@@ -10,7 +10,7 @@ const MatchReview = require('./models/MatchReview');
 const Notification = require('./models/Notification');
 
 const DEMO_USERS = [
-  { name: 'Demo Admin', email: 'admin@lumen.test', password: 'Admin#lumen1', role: 'admin', phone: '03001234567' },
+  { name: 'Demo Admin', email: 'admin@lumen.com', password: 'User123@', role: 'admin', phone: '03001234567' },
   { name: 'Demo Owner', email: 'owner@lumen.test', password: 'Member#lumen1', role: 'user', phone: '03007654321' },
   { name: 'Demo Finder', email: 'finder@lumen.test', password: 'Member#lumen1', role: 'user', phone: '03001112233' },
   { name: 'Demo Guest', email: 'guest@lumen.test', password: 'Member#lumen1', role: 'user', phone: '' },

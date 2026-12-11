@@ -4,7 +4,7 @@ export function HowItWorks() {
   return (
     <div className="page narrow prose">
       <p className="eyebrow">The rule, in the open</p>
-      <h1>How a report becomes a lumen</h1>
+      <h1>How a report becomes a reunion</h1>
       <p>
         When you file a missing item, lumen compares it with found reports. When you file a found item, lumen compares it with missing reports.
         A person is never compared with their own report. Contact details and the private hint are not sent to the model.
@@ -23,9 +23,9 @@ export function HowItWorks() {
       </p>
       <h2>When two scores are both above 8</h2>
       <p>
-        Automatic lumen happens only when a single pair is above 8. If two pairs both score that high, both wait for a moderator, so two people are not told they own the same object.
+        Automatic reunion happens only when a single pair is above 8. If two pairs both score that high, both wait for a moderator, so two people are not told they own the same object.
       </p>
-      <h2>After a lumen</h2>
+      <h2>After a reunion</h2>
       <p>
         Both people can see each other’s name and contact details. Either person can mark the item returned once it has changed hands.
       </p>
